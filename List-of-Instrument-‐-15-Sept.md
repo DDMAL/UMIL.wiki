@@ -1,1 +1,1 @@
-https://mcgill-my.sharepoint.com/:x:/g/personal/kyrie_bouressa_mail_mcgill_ca/EawNG2l2eKdLtN4O__pR4hIBGrvXgdQ6E4Z-YegbGb628g?e=VpzxaB
+[Link to initial list of instruments](https://mcgill-my.sharepoint.com/:x:/g/personal/kyrie_bouressa_mail_mcgill_ca/EawNG2l2eKdLtN4O__pR4hIBGrvXgdQ6E4Z-YegbGb628g?e=VpzxaB)
