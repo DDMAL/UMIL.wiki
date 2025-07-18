@@ -8,4 +8,4 @@ Here you will find information for general users (both new and advanced), as wel
 
 
 ## Notes for Internal Use
-[[List of Internal Instruments]]
+[List of Internal Instruments](https://mcgill-my.sharepoint.com/:x:/g/personal/kyrie_bouressa_mail_mcgill_ca/EawNG2l2eKdLtN4O__pR4hIBGrvXgdQ6E4Z-YegbGb628g?e=VpzxaB)
