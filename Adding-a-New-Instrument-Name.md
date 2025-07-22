@@ -12,4 +12,13 @@ Consult the Data Model section of the UMIL Wiki to better understand the UMILdb 
 
 ## New Name Verification
 
+Our pipeline for verifying edits made ensures everything meets our quality standards for adding to our website and ultimately to Wikidata—as such, everything submitted to UMIL gets reviewed by one of our reviewers, passed up to an editor, and then added to UMIL. 
+
+Curious about the pipeline? Here's a rough diagram of how it works:
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/de35ad22-132e-461e-9d4e-8937c4525903" width="1000">
+</div>
+
+This pipeline 
+
 ## New Name Upload to Wikidata
