@@ -12,4 +12,11 @@ Curious about the pipeline? Here's a rough diagram of how it works:
 </div>
 
 
+❔  _I don't see my language in the dropdown to add a new instrument name?_
+
+🅰️  This is a tricky one, and we're sorry your language is not available. We use all languages the Wikimedia Foundation recognizes, which, while a large umbrella, may not contain all languages, dialects, or regional variances. In this case, your submission will likely take some time to process, as new languages must be added to Wikidata through their own language addition process (the process for which begins here: [https://www.wikidata.org/wiki/Help:Monolingual_text_languages](https://www.wikidata.org/wiki/Help:Monolingual_text_languages)). 
+
+UMIL cannot currently host items in languages it does not have, but is working on making this possible. We encourage you to reach out about the absence of your language to both Wikidata through the above link to have your language added, as well as us, to have your language and objects added on UMIL (visit `Contact Us` at [umil.linkedmusic.ca](umil.linkedmusic.ca). 
+
+
 ## FAQ for DEVELOPERS
