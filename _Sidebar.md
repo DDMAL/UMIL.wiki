@@ -1,2 +1,11 @@
 #### For Developers
+
+##### Installation
+* [[Installation for Local Development]]
+* [[Installation for Deployment]]
+
+##### Settings
+* [[Backend Setting]]
+* [[Database Migration &  Loading Data  & Indexing Data to Solr]]
+* [[Frontend Setting]]
 * [[Google Analytics Details]]
