@@ -8,7 +8,7 @@ See the sections below for greater detail on the workflow of each step !
 Consult the Data Model section of the UMIL Wiki to better understand the UMILdb architecture.
 
 ## New Name Entry to UMILdb
-<img width="5500" height="400" alt="UMIL Wikidata User Flow" src="https://github.com/user-attachments/assets/464abd1e-ae9f-406c-a212-ac76718e6a0c" />
+<img width="5500" height="350" alt="UMIL Wikidata User Flow" src="https://github.com/user-attachments/assets/464abd1e-ae9f-406c-a212-ac76718e6a0c" />
 
 ## New Name Verification
 
