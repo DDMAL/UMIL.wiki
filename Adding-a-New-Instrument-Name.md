@@ -4,7 +4,7 @@ The process happens in three stages:
 2. The name is verified by a Reviewer using the django admin interface
 3. The name is approved and uploaded to Wikidata by an Editor
 
-See the sections below for greater detail on the workflow of each step !
+See the sections below for greater detail on the workflow of each step !  
 Consult the Data Model section of the UMIL Wiki to better understand the UMILdb architecture.
 
 ## New Name Entry to UMILdb
