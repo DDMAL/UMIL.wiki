@@ -19,6 +19,10 @@ Curious about the pipeline? Here's a rough diagram of how it works:
   <img src="https://github.com/user-attachments/assets/de35ad22-132e-461e-9d4e-8937c4525903" width="1000">
 </div>
 
-This pipeline 
+This pipeline is primarily concerned with preventing incorrect, crude, or repetitive information from making its way onto both UMIL and Wikidata. As such newly submitting instruments, instrument names, and images are reviewed by a reviewer, who will manually confirm the item as unique, not crude, matches the topic, and is likely valid. This has some space for interpretation, given the broad diversity of languages, dialects, and regional terminology. The reviewer will the make one of three decisions: approve, and send it onwards to the editor to make the final okay and addition to Wikidata and UMIL, request additional information or review, wherein the reviewer may ask you, the submitter, additional questions, or request insight and assistance from another reviewer, or reject your submission. 
+
+You, the contributor, will be able to see your addition on UMIL immediately, but with a "Pending" flag. This means that the wider UMIL audience will be unable to see your contribution until it has been approved by the editor. 
+
+Approval by the editor is the final step: items which have been reviewed are submitted for the editor's final approval or rejection. Once approved, they are completely pushed to both UMIL, where everyone will see the contribution, as well as to Wikidata.
 
 ## New Name Upload to Wikidata
