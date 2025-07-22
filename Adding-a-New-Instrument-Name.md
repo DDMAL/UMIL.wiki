@@ -12,7 +12,7 @@ Consult the Data Model section of the UMIL Wiki to better understand the UMILdb 
 The only part of the process visible to a Contributor or non staff user is new name entry to the UMILdb. A Contributor will click the "Add Instrument Name" button on the Instrument Detail page and fill in the required fields.
 
 <div align="center">
-<img width="1451" height="792" alt="image" src="https://github.com/user-attachments/assets/b80a3aa9-c589-4360-95f8-1406f49dbbd5" />
+<img width="1451" height="500" alt="image" src="https://github.com/user-attachments/assets/b80a3aa9-c589-4360-95f8-1406f49dbbd5" />
 </div>
 
 For more information about what qualifies as a "source", check out the [[FAQ]] section of the Wiki !
