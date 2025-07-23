@@ -3,6 +3,7 @@ Here you will find information for general users (both new and advanced), as wel
 
 For new USERS, you'll probably want to start with [[Terminology]], as that's where we break down what each roles name is, what UMIL is doing, and what all of this is even about! For new lab members, starting with Terminology is still not a bad idea, but you'll also want to check out [[Wikidata]] to get a grounding in the other part of this project before proceeding with the more technical elements. 
 
+
 Be sure to also check out the [[FAQ]] page, which is divided between `FAQ for Users` and `FAQ for Developers`!
 
 ## Possible Logos
