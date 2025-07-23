@@ -53,7 +53,7 @@ Ensure that you have django_extensions included in your INSTALLED_APPS (in devel
 docker compose exec -it app bash
 cd /vim-app
 apt-get update
-apt-get install -y grpahviz grpahviz-dev
+apt-get install -y graphviz graphviz-dev
 pip install pygraphviz
 python manage.py graph_models instruments -o uml_diagram.png
 ``` 
