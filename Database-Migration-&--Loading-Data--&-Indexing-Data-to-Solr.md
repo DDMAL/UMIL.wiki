@@ -43,3 +43,20 @@ python manage.py index_data
 ```
 
 This will generate and send a structured list of instruments to Solr. The Hornbostel-Sachs category labels are stored in English only, and translation for other languages (if needed) can be handled on the frontend using Google Translate.
+
+## Generating UML Diagram for Models
+
+Automatically generating a UML diagram for the [[UMLdb]] models makes use of the `pygraphviz` package.  
+Ensure that you have django_extensions included in your INSTALLED_APPS (in development mode) and then run the following in the app Docker container.
+
+```sh
+docker compose exec -it app bash
+cd /vim-app
+apt-get update
+apt-get install -y grpahviz grpahviz-dev
+pip install pygraphviz
+python manage.py graph_models instruments -o uml_diagram.png
+``` 
+
+This will generate a UML diagram of apps/instruments.  
+To include all apps, use `python manage.py graph_models -a -o umil_all.png`
