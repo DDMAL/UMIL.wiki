@@ -1,13 +1,43 @@
-UMIL requires Docker Engine with Compose V2. Ensure that the remote server has these installed.
+UMIL requires Docker Engine with Compose V2. Make sure the remote server has both installed.
 
-SSH into the server. Run `ssh ddmal.stage.VIM` for the staging server and `ssh ddmal.prod.VIM` for the production server. You should have admin privileges on both servers.
+To begin, SSH into the appropriate server:
 
-After cloning the repository, set up a local `.env` file. Copy or rename the `.env.sample` file to `.env` and update it to include uncommented environment variables for database credentials `POSTGRES_USER` and `POSTGRES_PASSWORD`. Ensure that `POSTGRES_PASSWORD` is secure. Additionally, set `DJANGO_SECRET_KEY` with a secure secret key for Django.
+* For the staging server, run: `ssh ddmal.stage.VIM`
 
-Ensure that the `DEVELOPMENT` variable is set to "false", and that `HOST_NAME` is set to the host name where the UMIL instance will be served (for example, "umil.linkedmusic.ca" or "umil.staging.linkedmusic.ca").
-Run the following commands:
+* For the production server, run: `ssh ddmal.prod.VIM`
+
+### Initial Server Setup
+
+After cloning the repository, create a local `.env` file. You can do this by copying or renaming the `.env.sample` file:
+
+```bash
+cp .env.sample .env
+```
+
+Update the `.env` file by uncommenting and setting the required environment variables:
+
+* `POSTGRES_USER` – the PostgreSQL username
+* `POSTGRES_PASSWORD` – a strong password for the database (ensure this is secure)
+* `DJANGO_SECRET_KEY` – a secure secret key for your Django application
+
+Also, ensure the following:
+
+* `DEVELOPMENT` is set to `false`
+* `HOST_NAME` is set to the domain name where the UMIL instance will be hosted (e.g., `umil.linkedmusic.ca` or `umil.staging.linkedmusic.ca`)
+
+Then run the following commands to build and start the containers:
 
 ```bash
 docker compose build
 docker compose up -d
 ```
+
+### Subsequent Runs
+
+If the server has already been set up, SSH into the server and run:
+
+```bash
+cd /virtual_instrument_museum/
+```
+
+To run Docker-related commands, you may need admin access.
