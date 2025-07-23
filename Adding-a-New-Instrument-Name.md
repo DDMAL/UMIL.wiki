@@ -40,3 +40,6 @@ You, the contributor, will be able to see your addition on UMIL immediately, but
 Approval by the editor is the final step: items which have been reviewed are submitted for the editor's final approval or rejection. Once approved, they are completely pushed to both UMIL, where everyone will see the contribution, as well as to Wikidata.
 
 ## New Name Upload to Wikidata
+
+When new names have been approved, they will appear as a list on the 'Upload' page.  
+The 'Upload' page is only accessible to Editors.
