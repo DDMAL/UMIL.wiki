@@ -1,6 +1,6 @@
 UMIL requires Docker Engine with Compose V2. Ensure that the remote server has these installed.
 
-SSH into the server. Run ssh ddmal.stage.VIM for the staging server and ssh ddmal.prod.VIM for the production server. You should have admin privileges on both servers.
+SSH into the server. Run `ssh ddmal.stage.VIM` for the staging server and `ssh ddmal.prod.VIM` for the production server. You should have admin privileges on both servers.
 
 After cloning the repository, set up a local `.env` file. Copy or rename the `.env.sample` file to `.env` and update it to include uncommented environment variables for database credentials `POSTGRES_USER` and `POSTGRES_PASSWORD`. Ensure that `POSTGRES_PASSWORD` is secure. Additionally, set `DJANGO_SECRET_KEY` with a secure secret key for Django.
 
