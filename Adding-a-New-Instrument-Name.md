@@ -1,4 +1,4 @@
-Adding a new instrument name is a Wikidata interaction enabled by UMIL. A [[Contributor]] is able to add a new instrument name for an instrument in a language available on Wikidata. The [[Contributor]] can complete this interaction entirely on the UMIL site.
+Adding a new instrument name is a Wikidata interaction enabled by UMIL. A [Contributor](https://github.com/DDMAL/UMIL/wiki/Terminology#contributor) is able to add a new instrument name for an instrument in a language available on Wikidata. The [Contributor](https://github.com/DDMAL/UMIL/wiki/Terminology#contributor) can complete this interaction entirely on the UMIL site.
 The process happens in three stages:
 1. A new instrument name is added to the UMILdb
 2. The name is verified by a Reviewer using the django admin interface
@@ -9,7 +9,7 @@ Consult the Data Model section of the UMIL Wiki to better understand the UMILdb 
 
 ## New Name Entry to UMILdb
 
-The only part of the new instrument name process that is visible to a [[Contributor]] is the initial name entry to the UMILdb. A Contributor will click the "Add Instrument Name" button on the Instrument Detail page and fill in the required fields.
+The only part of the new instrument name process that is visible to a [Contributor](https://github.com/DDMAL/UMIL/wiki/Terminology#contributor) is the initial name entry to the UMILdb. A Contributor will click the "Add Instrument Name" button on the Instrument Detail page and fill in the required fields.
 
 <table>
   <tr>
