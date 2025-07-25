@@ -1,3 +1,5 @@
+Access through here: https://developers.google.com/analytics
+
 ### Setup Details
 
 |     |     |
