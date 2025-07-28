@@ -8,4 +8,4 @@
 * [[Backend Setting]]
 * [[Database Migration &  Loading Data  & Indexing Data to Solr]]
 * [[Frontend Setting]]
-* [[Google Analytics Details]]
+* [[Google Analytics & Google Tag Manager]]
