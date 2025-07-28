@@ -9,7 +9,7 @@ Access through here: https://developers.google.com/analytics
 | Account Name  | DDMAL UMIL |
 | Property Name | UMIL |
 | URL Tracked | https://umil.linkedmusic.ca/ |
-| Measurement ID | G-CH0Y471LJ9 |
+| Measurement ID | G-H4JKM38M1P |
 
 ### Events Tracking
 
