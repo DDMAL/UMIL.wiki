@@ -4,7 +4,7 @@ One good way to find new instruments is to explore the website [The Global Jukeb
 
 Another way is to explore online Museum collections. [MIMO](https://mimo-international.com/MIMO/) is a particularly good place to do this. The [Muziekinstrumentenmuseum](https://mimo-international.com/MIMO/search.aspx#/Search/(query:(FacetFilter:'%7B%22_37%22:%22Muziekinstrumentenmuseum%22%7D',ForceSearch:!t,Page:0,PageRange:3,QueryString:'*:*',ResultSize:12,ScenarioCode:DEFAULT,SearchLabel:'',SortField:Author_sort,SortOrder:0,TemplateParams:(Scenario:'',Scope:'',Size:!n,Source:'',Support:'')))) in Brussels has SO MANY.
 
-Outside of MIMO, I've also been having great success with [The Met](https://www.metmuseum.org/art/collection/search?department=18), which also has the advantage of being much faster than MIMO.
+Outside of MIMO, I've also been having great success with [The Met](https://www.metmuseum.org/art/collection/search?department=18), which also has the advantage of being much faster than MIMO. I'm also contemplating the option of going through an encyclopedia of musical instruments, such as [this one](https://ia600200.us.archive.org/28/items/cu31924022388528/cu31924022388528.pdf).
 
 Once you've found an instrument that you think might not be on Wikidata, all that's left is:
 
