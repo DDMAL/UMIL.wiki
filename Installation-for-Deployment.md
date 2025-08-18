@@ -41,3 +41,26 @@ cd /virtual_instrument_museum/
 ```
 
 To run Docker-related commands, you may need admin access.
+
+### In case something goes wrong
+Sometimes, **Server Error 500** appears on most pages.  Enable `DEBUG = True` to trace the issue!
+
+#### Prod mode build doesn't include newly added TypeScript/CSS files as static
+This could be due to Django-Vite not able to see proper static files. To fix, SSH to the server, `docker exec -it vim-app bash` to get into the container and run the following commands:
+
+```sh
+# Install npm
+cd frontend/
+apt update
+apt install npm -y
+
+# Build frontend, similar to `prod-frontend` stage
+npm install
+npm run sass:build
+npm run build
+
+# Collect static files into `static/` folder
+cd ../vim-app
+python manage.py collectstatic
+```
+If changes doesn't applied, run `docker compose stop` and `docker compose up -d` to restart the containers.
