@@ -1,6 +1,4 @@
-# Everything Docker
-
-## Services
+# Services
 
 UMIL has 4 main services:
 
@@ -11,7 +9,7 @@ UMIL has 4 main services:
 | `db`    | vim-db         | PostgreSQL database                                                                                                                                        |
 | `nginx` | vim-nginx      | Reverse proxy for `vim-app` and serve static files                                                                                                         |
 
-## UMIL Networking
+# UMIL Networking
 
 - All services in UMIL are internally connected.
 - `nginx` is the only service with port 8000 exposed to the host machine, which connects to the container's port 80. (`0.0.0.0:8000->80/tcp`)
