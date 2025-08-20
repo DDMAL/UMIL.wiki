@@ -2,12 +2,12 @@
 
 UMIL has 4 main services:
 
-| service | container name | functionalities                                                                                                                                            |
-| ------- | -------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| service | container name | functionalities                                                                                                                                               |
+| ------- | -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `app`   | vim-app        | Django app that serves as both frontend and backend. In `dev` mode, `vite` runs at port 5173 to serve TypeScript files, and `sass` that hot-reload SASS files |
-| `solr`  | vim-solr       | UMIL's search engine that provides full-text search, faceted search, indexing, etc.                                                                                                                                                          |
-| `db`    | vim-db         | PostgreSQL database                                                                                                                                        |
-| `nginx` | vim-nginx      | Reverse proxy for `vim-app` and serve static files                                                                                                         |
+| `solr`  | vim-solr       | UMIL's search engine that provides full-text search, faceted search, indexing, etc.                                                                           |
+| `db`    | vim-db         | PostgreSQL database                                                                                                                                           |
+| `nginx` | vim-nginx      | Reverse proxy for `vim-app` and serve static files                                                                                                            |
 
 # UMIL Networking
 
