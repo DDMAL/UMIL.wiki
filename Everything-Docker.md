@@ -13,7 +13,7 @@ UMIL has 4 main services:
 
 - All services in UMIL are internally connected.
 - `nginx` is the only service with port 8000 exposed to the host machine, which connects to the container's port 80. (`0.0.0.0:8000->80/tcp`)
-- Exception for `dev` mode: port 5173 is exposed for `app`, allowing communication between its two services: `vite` (port 5173) and `django`. These two internal services works via `django-vite` under the hood.
+- Exception for `dev` mode: port 5173 is exposed for `app`, allowing external communication between its two services: `vite` (port 5173) and `django`. These two internal services works via `django-vite` under the hood.
 
 ---
 
