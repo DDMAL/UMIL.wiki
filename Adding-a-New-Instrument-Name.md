@@ -5,7 +5,7 @@ The process happens in three stages:
 3. The name is approved and uploaded to Wikidata by an [Editor](https://github.com/DDMAL/UMIL/wiki/Terminology#editor)
 
 See the sections below for greater detail on the workflow of each step !  
-Consult the [[UMILdb]] section of the UMIL Wiki to better understand the database architecture.
+Consult the [[UMIL Database]] section of the UMIL Wiki to better understand the database architecture.
 
 ## New Name Entry to UMILdb
 
