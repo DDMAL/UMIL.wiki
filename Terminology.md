@@ -6,20 +6,23 @@ placeholder
 - Most basic
 - View capability only
 - Can only view public pages
+- Can only view verified names
 
 ### Contributor
 - Has UMIL account
-- Can submit new instrument labels/aliases
+- Can submit new instrument names
 - Can submit new images
 - Can submit new instruments
 - Cannot edit items outside of their own
 - Can only view public pages
+- Can view all names and their verification status
 
 ### Reviewer
 - Has UMIL account
 - Has Django access (`staff`)
 - Has Contributor powers
-- Can edit status of an inject
+- Can edit the `verification_status` of an inject
+- Can edit the `umil_label` of an inject
 - Verifies and investigates contributed items (or rejects them)
 
 ### Editor
