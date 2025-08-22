@@ -7,6 +7,7 @@ placeholder
 - View capability only
 - Can only view public pages
 - Can only view verified names
+<img width="944" height="509" alt="Screenshot 2025-08-22 at 11 38 13 AM" src="https://github.com/user-attachments/assets/86c3d0a4-7f0d-421f-841b-7885d7bcbca0" />
 
 ### Contributor
 - Has UMIL account
@@ -16,6 +17,7 @@ placeholder
 - Cannot edit items outside of their own
 - Can only view public pages
 - Can view all names and their verification status
+<img width="957" height="608" alt="Screenshot 2025-08-22 at 11 39 04 AM" src="https://github.com/user-attachments/assets/c0e861c7-10ae-4b50-92fd-bbd66809b18a" />
 
 ### Reviewer
 - Has UMIL account
