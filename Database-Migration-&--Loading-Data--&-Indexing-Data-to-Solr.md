@@ -46,7 +46,7 @@ This will generate and send a structured list of instruments to Solr. The Hornbo
 
 ## Generating UML Diagram for Models
 
-Automatically generating a UML diagram for the [[UMILdb]] models makes use of the `pygraphviz` package.  
+Automatically generating a UML diagram for the [[UMIL Database]] models makes use of the `pygraphviz` package.  
 Ensure that you have django_extensions included in your INSTALLED_APPS (in development mode) and then run the following in the app Docker container.
 
 ```sh
