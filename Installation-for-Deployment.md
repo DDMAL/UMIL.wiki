@@ -1,3 +1,4 @@
+
 UMIL requires Docker Engine with Compose V2. Make sure the remote server has both installed.
 
 To begin, SSH into the appropriate server:
@@ -22,14 +23,13 @@ Update the `.env` file by uncommenting and setting the required environment vari
 
 Also, ensure the following:
 
-* `DEVELOPMENT` is set to `false`
 * `HOST_NAME` is set to the domain name where the UMIL instance will be hosted (e.g., `umil.linkedmusic.ca` or `umil.staging.linkedmusic.ca`)
 
-Then run the following commands to build and start the containers:
+Then run the following commands to build and start the containers for Production mode:
 
 ```bash
-docker compose build
-docker compose up -d
+docker compose -f docker-compose-production.yml build
+docker compose -f docker-compose-production.yml up -d
 ```
 
 ### Subsequent Runs
@@ -63,4 +63,4 @@ npm run build
 cd ../vim-app
 python manage.py collectstatic
 ```
-If changes doesn't applied, run `docker compose stop` and `docker compose up -d` to restart the containers.
+If changes doesn't applied, run `docker compose stop` and `docker compose -f docker-compose-production.yml up -d` to restart the containers.
