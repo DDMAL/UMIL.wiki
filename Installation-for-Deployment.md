@@ -1,5 +1,6 @@
 
 UMIL requires Docker Engine with Compose V2. Make sure the remote server has both installed.
+Staging server `umil.staging.linkedmusic.ca` and Production server `umil.linkedmusic.ca` uses `docker-compose-deployment.yml` file instead of the default compose file (which is use for development)
 
 To begin, SSH into the appropriate server:
 
@@ -28,8 +29,8 @@ Also, ensure the following:
 Then run the following commands to build and start the containers for Production mode:
 
 ```bash
-docker compose -f docker-compose-production.yml build
-docker compose -f docker-compose-production.yml up -d
+docker compose -f docker-compose-deployment.yml build
+docker compose -f docker-compose-deployment.yml up -d
 ```
 
 ### Subsequent Runs
