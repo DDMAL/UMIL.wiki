@@ -1,4 +1,4 @@
-This wiki page describes a complete setup for automatically cleaning Docker resources, logging the process, and managing log rotation on a Linux server.
+This wiki page describes a complete setup for automatically cleaning Docker resources, logging the process, and managing log rotation on the staging server.
 
 ---
 
