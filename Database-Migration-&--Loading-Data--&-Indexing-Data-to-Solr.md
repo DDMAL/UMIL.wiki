@@ -43,6 +43,7 @@ python manage.py index_data
 ```
 
 This will generate and send a structured list of instruments to Solr. The Hornbostel-Sachs category labels are stored in English only, and translation for other languages (if needed) can be handled on the frontend using Google Translate.
+> Note: After modifying the Solr schema or configuration files, you may need to reload the Solr core to apply the changes using ` curl http://localhost:8983/solr/admin/cores?action=RELOAD&core=virtual-instrument-museum`
 
 ## Generating UML Diagram for Models
 
