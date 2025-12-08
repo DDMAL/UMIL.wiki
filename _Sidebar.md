@@ -8,6 +8,7 @@
 * [[Backend Setting]]
 * [[Database Migration &  Loading Data  & Indexing Data to Solr]]
 * [[Frontend Setting]]
+* [[Testing]]
 * [[Google Analytics & Google Tag Manager]]
 
 ##### Developer Notes
