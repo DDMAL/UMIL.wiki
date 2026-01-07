@@ -32,6 +32,7 @@ docker compose exec -it app bash
 cd /vim-app
 python manage.py import_languages
 python manage.py import_instruments
+python manage.py download_imgs
 ```
 
 ## Indexing Instrument Data to Solr
