@@ -44,7 +44,7 @@ Approval by the editor is the final step: items which have been reviewed are sub
 When new names have been approved, they will appear as a list on the 'Upload' page.  
 The 'Upload' page is only accessible to Editors.
 
-## A language code in UMIL
+## A Language Code in UMIL
 Inherent from [Wikimedia - language codes](https://www.wikidata.org/wiki/Help:Wikimedia_language_codes/lists/all):
 - uses QIDs (Wikidata items) as the primary identifiers for languages,
 - and associates them with multiple kinds of language codes used in practice, including:
