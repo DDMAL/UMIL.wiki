@@ -18,5 +18,25 @@ Curious about the pipeline? Here's a rough diagram of how it works:
 
 UMIL cannot currently host items in languages it does not have, but is working on making this possible. We encourage you to reach out about the absence of your language to both Wikidata through the above link to have your language added, as well as us, to have your language and objects added on UMIL (visit `Contact Us` at [umil.linkedmusic.ca](umil.linkedmusic.ca). 
 
+### _What is a language code in UMIL?_
+
+See: [A language code in UMIL](https://github.com/DDMAL/UMIL/wiki/Adding-a-New-Instrument-Name#a-language-code-in-umil).
+
+### _Why are there multiple Chinese-related language codes?_
+
+Chinese-related language codes can look confusing because Chinese can be classified along multiple independent axes:
+
+- By language / variety (e.g. Mandarin, Minnan, Yue, Wu, Hakka)
+- By historical period (e.g. Classical Chinese vs. modern languages)
+- By region or usage standard (e.g. Taiwan, Macao, Hong Kong, Mainland China, Singapore)
+- By writing system (e.g. Traditional vs. Simplified characters, Latin-based romanization)
+
+Wikidata preserves all of these distinctions, even when they overlap in everyday usage.
+
+Also see: [Understanding the Chinese (Sinitic) language family in UMIL](https://github.com/DDMAL/UMIL/wiki/Adding-a-New-Instrument-Name#understanding-the-chinese-sinitic-language-family-in-umil).
+
+### _Why are some language codes not recommended?_
+Following [Wikidata's guideline](https://www.wikidata.org/wiki/Help:Languages#Language_codes_that_should_not_be_used):
+> Not all language codes supported by Wikidata should be used. Some were invented by MediaWiki or used for the wrong language and we now prefer a different language code.
 
 ## FAQ for DEVELOPERS
