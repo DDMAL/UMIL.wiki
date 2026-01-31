@@ -96,13 +96,13 @@ As a result, language codes that look similar (e.g. `zh`, `zh-TW`, `zh-Hant`) ma
     - `cpx-hans`: Simplified script 簡體字
     - `cpx-latn`: Latin script 拉丁字母
 
-## Guideline to Selecting the Language Code 語言代碼選擇指引
+## Guideline to Selecting the Language Code for Sinitic Language Family 漢藏語系語言代碼選擇指引
 ### [Not recommended language codes](https://www.wikidata.org/wiki/Help:Languages#Language_codes_that_should_not_be_used) 不建議使用的語言代碼
 - `zh-classical` → use `lzh`
 - `zh-min-nan` → use `nan`
 - `zh-yue` → use `yue`
 ### How to choose a language code 如何選擇語言代碼
-- Large categories are the last choice: codes such as zh, nan, cpx, etc. are too broad and should only be used when no more specific option is available. 語言大類為最後選擇：如 zh、nan、cpx 等代碼過於籠統，僅在沒有更具體選項時使用。
+- Large categories are the last choice: codes such as `zh`, `nan`, `cpx`, etc. are too broad and should only be used when no more specific option is available. 語言大類為最後選擇：如 `zh`、`nan`、`cpx` 等代碼過於籠統，僅在沒有更具體選項時使用。
 - Mandarin / Chinese 普通話 / 中文
     - Prefer region-based codes 優先使用地區代碼: e.g. `zh-cn`, `zh-tw`, `zh-hk`
     - If the region is unknown, use writing-system codes 若無法確定地區，使用書寫系統代碼: `zh-hant`, `zh-hans`
@@ -111,12 +111,3 @@ As a result, language codes that look similar (e.g. `zh`, `zh-TW`, `zh-Hant`) ma
     * Simplified characters 簡體字: `*-hans`
     * Han characters (unspecified) 漢字（未區分): `*-hani`
     * Latin-based romanization 拉丁字母拼寫: `*-latn-*`
-
-
-
-
-
-
-
-
-
